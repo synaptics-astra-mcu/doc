@@ -20,6 +20,8 @@ This section contains detailed release notes for all versions of the Synaptics A
 
 - :doc:`SDK_Release_1.8.0` - **SDK Release 1.8.0** - Latest release notes featuring new capabilities, enhancements, and important updates for the Astra MCU SDK platform.
 
+- :doc:`SDK_Release_1.7.0` - **SDK Release 1.7.0** - Latest release notes featuring new capabilities, enhancements, and important updates for the Astra MCU SDK platform.
+
 - :doc:`SDK_Release_1.6.0` - **SDK Release 1.6.0** - Latest release notes featuring new capabilities, enhancements, and important updates for the Astra MCU SDK platform.
 
 - :doc:`SDK_Release_1.5.0` - **SDK Release 1.5.0** - Latest release notes featuring new capabilities, enhancements, and important updates for the Astra MCU SDK platform.

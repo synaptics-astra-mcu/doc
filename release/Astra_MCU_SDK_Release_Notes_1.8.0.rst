@@ -312,11 +312,6 @@ Known Issues
 |             |    failure         |                |          |
 |             |    observed.       |                |          |
 +-------------+--------------------+----------------+----------+
-| SRSDKI-2399 | [SR110] Doorbell   | Jpeg pre-roll  | High     |
-|             | application stops  |                |          |
-|             | at the beginning   |                |          |
-|             | and doesn’t run    |                |          |
-+-------------+--------------------+----------------+----------+
 | SRSDKI-2391 | [SL2610]: FC Fails | Flight control | High     |
 |             | with interrupt     |                |          |
 |             | error.             |                |          |
