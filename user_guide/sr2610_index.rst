@@ -20,7 +20,6 @@ This section provides comprehensive user guides and demo applications for the SL
    ../srsdk/examples/driver_examples/i2c_exp_app/README
    ../srsdk/examples/driver_examples/i2c_scan_sample_app/README
    ../srsdk/examples/driver_examples/i2s_sample_app/README
-   ../srsdk/examples/driver_examples/i3c_sample_app/README
    ../srsdk/examples/driver_examples/nand_sample_app/README
    ../srsdk/examples/driver_examples/spwm_sample_app/README
    ../srsdk/examples/driver_examples/timer_sample_app/README
@@ -56,9 +55,6 @@ This section provides comprehensive user guides and demo applications for the SL
 
 :doc:`../srsdk/examples/driver_examples/i2s_sample_app/README`
    **I2S Sample App Demo** - Demonstrates I2S interface setup and audio data transfer flow for peripheral communication.
-
-:doc:`../srsdk/examples/driver_examples/i3c_sample_app/README`
-   **I3C Sample App Demo** - A complete guide for the I3C Driver sample application, demonstrate I3C controller and target operation with dynamic address assignment, CCC handling, blocking and non-blocking transfers, IBI/MR/Hot-Join events, I2C compatibility mode, and speed-test validation.
 
 :doc:`../srsdk/examples/driver_examples/nand_sample_app/README`
    **Nand Sample App Demo** - Demonstrates initialization, JEDEC ID detection, erase, read, and write operations on an external SPI-NAND flash device.
