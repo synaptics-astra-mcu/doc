@@ -13,7 +13,7 @@ The board connects in USB composite mode (CDC + HID), so the serial logger stays
 This application supports:
 - `SR110_RDK`
 
-Select the defconfig that matches your target board, and the build system will pick the corresponding board-specific hardware setup from hw/<BOARD>/.
+Select the defconfig that matches your target board, and the build system will pick the corresponding board-specific hardware setup from `hw/<BOARD>/`.
 
 ## Prerequisites
 - Choose **one** setup path:
